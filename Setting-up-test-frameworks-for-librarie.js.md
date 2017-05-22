@@ -60,12 +60,10 @@ Installing all dependencies
 ### Step 1 - Import libraries required for creating libraryItem
 
     ```typescript
-
-        import * as LibraryEntryPoint from '../src/entry-point';
-        import { LibraryContainer }  from '../src/components/LibraryContainer';
-        import { LibraryItem } from '../src/components/LibraryItem';
-        import { ItemData } from "../src/LibraryUtilities";
-
+    import * as LibraryEntryPoint from '../src/entry-point';
+    import { LibraryContainer }  from '../src/components/LibraryContainer';
+    import { LibraryItem } from '../src/components/LibraryItem';
+    import { ItemData } from "../src/LibraryUtilities";
     ```
 
 ### Step 2 - Definition of test

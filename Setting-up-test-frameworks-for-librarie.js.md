@@ -55,7 +55,7 @@ Installing all dependencies
 - Chai, Enzyme are some of the assertion libraries useful for react testing.
 
 ## Structure of Jest test has following sections :
-- Create a component from libraryUI. The following example is for item “LibraryItem”.
+- Create a component from libraryUI. The following example is for item “LibraryItem”
 
 ### Step 1 - Import libraries required for creating libraryItem
 

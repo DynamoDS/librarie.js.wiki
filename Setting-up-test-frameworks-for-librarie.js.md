@@ -122,3 +122,16 @@ Installing all dependencies
     ```
 
 
+## Setup and create coverage report :
+- Coverage:
+
+Add configuration to Package.json:
+
+    ```
+    "scripts": {
+    "testcover": "jest --coverage"
+    }
+    ```
+   ` $“npm run testcover” `
+
+Sample Coverage report

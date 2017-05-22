@@ -65,6 +65,7 @@ Installing all dependencies
         import { LibraryItem } from '../src/components/LibraryItem';
         import { ItemData } from "../src/LibraryUtilities";
     ```
+
 ### Step 2 - Definition of test
 - Define a test 
   A Simple Jest test looks like following 

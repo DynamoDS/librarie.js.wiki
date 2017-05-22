@@ -58,7 +58,7 @@ Installing all dependencies
 - Create a component from libraryUI. The following example is for item “LibraryItem”
 
 ### Step 1 - Import libraries required for creating libraryItem
-
+- Import UI components 
     ```typescript
     import * as LibraryEntryPoint from '../src/entry-point';
     import { LibraryContainer }  from '../src/components/LibraryContainer';

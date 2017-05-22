@@ -57,15 +57,6 @@ Installing all dependencies
 ## Structure of Jest test has following sections :
 - Create a component from libraryUI. The following example is for item “LibraryItem”.
 
-### Step 1
-- Import libraries required for creating libraryItem
-
-    ```typescript
-        import * as LibraryEntryPoint from '../src/entry-point';
-        import { LibraryContainer }  from '../src/components/LibraryContainer';
-        import { LibraryItem } from '../src/components/LibraryItem';
-        import { ItemData } from "../src/LibraryUtilities";
-    ```
 ### Step 1 - Import libraries required for creating libraryItem
 
     ```typescript

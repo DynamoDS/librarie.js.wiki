@@ -67,8 +67,7 @@ Installing all dependencies
     ```
 
 ### Step 2 - Definition of test
-- Define a test 
-  A Simple Jest test looks like following 
+- An example test looks like following 
 
     ```typescript
     describe("sample test", function () {

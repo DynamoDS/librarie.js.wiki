@@ -76,7 +76,8 @@ Installing all dependencies
     });
     });
     ```
-    - Defines a test suite by keyword “describe”.
+What each keyword in test means:
+    - Define a test suite by keyword “describe”.
     - Define a test  “it”.
     - Define data for each test by “beforeEach” 
     - Verify results by  “expect”  

@@ -14,15 +14,14 @@ Installing all dependencies
     `"scripts": {
     "testjest": "jest"
     }`
-
+  This script will be called when command run "testjest" is called
 ## Additional configurations to use babel 
- Babel is used for translating the typescript to es2015 from es2016 at compile time.
   - Create a config file “.babelrc”.
  ` $ npm install echo '{ "presets": ["es2015"] }' > .babelrc `
-
+ Babel is used for translating the typescript to es2015 from es2016 at compile time.
 ## Configuration to support typescript
 - Install npm install --save-dev ts-jest @types/jest
-- Add following lines to package.json 
+- Add following lines to package.json to support typescript which is used in the project extensively.
   ```
   "jest": {
      "transform": {

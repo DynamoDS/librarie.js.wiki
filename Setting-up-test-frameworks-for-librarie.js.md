@@ -135,4 +135,3 @@ Add configuration to Package.json:
    ` $“npm run testcover” `
 
 Sample Coverage report
-https://github.com/monikaprabhu/librarie.js/blob/4eb275717309d07e17504f0f146a0630ab56d862/docs/wikifortest/coveragereport.png

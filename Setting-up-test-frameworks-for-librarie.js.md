@@ -49,6 +49,7 @@ Installing all dependencies
     `$ npm run testjest`
 
     Test file is at folder `./__test__/`
+
 ![](https://github.com/monikaprabhu/librarie.js/blob/4eb275717309d07e17504f0f146a0630ab56d862/docs/wikifortest/testreport.png)
 
 ## Libraries for testing

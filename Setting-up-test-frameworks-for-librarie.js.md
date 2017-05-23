@@ -120,7 +120,7 @@ Installing all dependencies
     header.simulate('click'); // enzyme function to simulate mouse click
     expect(libraryItem.state('expanded')).to.be.true; // verify the state is changed
     ```
-
+Example test is found at -https://github.com/DynamoDS/librarie.js/pull/62 
 
 ## Setup and create coverage report :
 - Coverage:

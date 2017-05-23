@@ -16,7 +16,8 @@ Installing all dependencies
     }`
 
 ## Additional configurations to use babel 
- - Create a config file “.babelrc”. Babel is used for translating the typescript to es2015 from es2016 at compile time.
+ Babel is used for translating the typescript to es2015 from es2016 at compile time.
+  - Create a config file “.babelrc”.
  ` $ npm install echo '{ "presets": ["es2015"] }' > .babelrc `
 
 ## Configuration to support typescript

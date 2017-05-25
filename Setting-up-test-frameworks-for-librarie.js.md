@@ -17,9 +17,6 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
 Test file is at folder `./__test__/`
 Test report 
 
-## Libraries for testing
-Chai, Enzyme are some of the assertion libraries useful for react testing.
-
 ## Jest test structure:
 
 ### An example test
@@ -39,12 +36,12 @@ describe("sample test", function () {
 
 ## Test with Jest + Enzyme
 
-Enzyme API focusses on rendering the react component and retrieving specific nodes from the rendered tree. There are many ways to render a component.
+Enzyme API focus on rendering the react component and retrieving specific nodes from the rendered tree. There are many ways to render a component.
 
 ### UI test with shallow
    
-   Shallow: Renders only the component under test. Dependent components
-   are not rendered. So very useful in writing unit tests.
+     - Renders only the component under test. 
+     - Dependent components are not rendered. So very useful in writing unit tests.
      
 ```typescript
 it("should create a LibraryContainer", function () { 
@@ -58,7 +55,8 @@ expect(libraryItem).to.have.lengthOf(1); }
 
 ### UI test with mount
           
-Render the component using “enzyme” function "mount" as we want to test the nested items. Example test to verify the mouse event expands the library item. 
+- Render the component using “enzyme” function "mount" as we want to test the nested items. 
+- Example test to verify the mouse event expands the library item. 
 
 Steps:
    1. Define Create libraryItem for unit test.
@@ -84,7 +82,6 @@ Steps:
 ```
 ## Create coverage report :
 
-Run Coverage
   ` $“npm run testcover” `
 
 Sample Coverage report looks like

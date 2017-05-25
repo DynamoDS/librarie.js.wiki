@@ -36,12 +36,12 @@ describe("sample test", function () {
 
 ## Test with Jest + Enzyme
 
-Enzyme API focus on rendering the react component and retrieving specific nodes from the rendered tree. There are many ways to render a component.
+Enzyme API focus on rendering the react component and retrieving specific nodes from the rendered tree. There are different ways to render a component.
 
 ### UI test with shallow
    
 - Renders only the component under test. 
-- Dependent components are not rendered. So very useful in writing unit tests.
+- Dependent components are not rendered,so very useful in writing  tests for single unit.
      
 ```typescript
 it("should create a LibraryContainer", function () { 
@@ -55,12 +55,12 @@ expect(libraryItem).to.have.lengthOf(1); }
 
 ### UI test with mount
           
-- Render the component using “enzyme” function "mount" as we want to test the nested items. 
+- Render the component using enzyme function "mount" as we want to test the nested items. 
 - Example test to verify the mouse event expands the library item. 
 
 Steps:
    1. Define Create libraryItem for unit test.
-   2. Mouse is implemented on header which is child item of libraryItem.
+   2. Mouse event is implemented on child item of libraryItem.
    3. Access child item to simulate the mouse click using enzyme function simulate.
    4. Verify "Props" to test for attributes. 
    5. Verify "State" for testing events.

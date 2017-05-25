@@ -65,7 +65,7 @@ Steps:
     2. Mouse is implemented on header which is child item of libraryItem.
     3. Access child item to simulate the mouse click using enzyme function simulate.
     4. Verify "Props" to test for attributes. 
-    5)	 Verify "State" for testing events.
+    5. Verify "State" for testing events.
 
 ```typescript
           it("should create a LibraryContainer", function () {

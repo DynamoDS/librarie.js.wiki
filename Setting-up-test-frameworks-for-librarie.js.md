@@ -32,9 +32,9 @@ describe("sample test", function () {
   });
 });
 ```
-   - Define a test suite by keyword “describe”.
-   - Define a test  “it”. 
-   - Verify results by  using “expect”
+   Define a test suite by keyword “describe”.
+   Define a test  “it”. 
+   Verify results by  using “expect”
 
 ## Test with Jest + Enzyme
 

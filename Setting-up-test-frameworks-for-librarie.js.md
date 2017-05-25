@@ -24,6 +24,11 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
 ## Jest test structure:
 
 ### An example test
+
+Steps:
+   1) Define a test suite by keyword “describe”.
+   2) Define a test  “it”. 
+   3) Verify results by  using “expect”.
  
 ```typescript
 describe("sample test", function () {
@@ -32,9 +37,6 @@ describe("sample test", function () {
   });
 });
 ```
-   Define a test suite by keyword “describe”.
-   Define a test  “it”. 
-   Verify results by  using “expect”
 
 ## Test with Jest + Enzyme
 
@@ -60,11 +62,11 @@ expect(libraryItem).to.have.lengthOf(1); }
 Render the component using “enzyme” function "mount" as we want to test the nested items. Example test to verify the mouse event expands the library item. 
 
 Steps:
--	Create libraryItem for unit test.
--	Mouse is implemented on header which is child item of libraryItem.
--	Access child item to simulate the mouse click using enzyme function simulate.
--	Verify "Props" to test for attributes. 
--	Verify "State" for testing events.
+    1)   Create libraryItem for unit test.
+    2)	 Mouse is implemented on header which is child item of libraryItem.
+    3)	 Access child item to simulate the mouse click using enzyme function simulate.
+    4)	 Verify "Props" to test for attributes. 
+    5)	 Verify "State" for testing events.
 
 ```typescript
           it("should create a LibraryContainer", function () {

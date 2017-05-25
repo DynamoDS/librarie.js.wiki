@@ -19,7 +19,7 @@ Test file is at folder `./__test__/`
 Test report 
 
 ## Libraries for testing
-- Chai, Enzyme are some of the assertion libraries useful for react testing.
+Chai, Enzyme are some of the assertion libraries useful for react testing.
 
 ## Jest test structure:
 

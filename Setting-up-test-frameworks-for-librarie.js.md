@@ -61,7 +61,7 @@ expect(libraryItem).to.have.lengthOf(1); }
 Render the component using “enzyme” function "mount" as we want to test the nested items. Example test to verify the mouse event expands the library item. 
 
 Steps:
-    1. Create libraryItem for unit test.
+    1. Define Create libraryItem for unit test.
     2. Mouse is implemented on header which is child item of libraryItem.
     3. Access child item to simulate the mouse click using enzyme function simulate.
     4. Verify "Props" to test for attributes. 

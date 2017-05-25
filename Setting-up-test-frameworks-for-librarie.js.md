@@ -8,7 +8,7 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
     
     `$ npm install`
     `$ npm install --save-dev jest babel-jest react-addons-test-utils`   
-    `$npm install --save-dev ts-jest @types/jest` //To support typescript
+    `$ npm install --save-dev ts-jest @types/jest` //To support typescript
 
 ## Run 
 

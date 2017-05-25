@@ -40,8 +40,8 @@ Enzyme API focus on rendering the react component and retrieving specific nodes 
 
 ### UI test with shallow
    
-     - Renders only the component under test. 
-     - Dependent components are not rendered. So very useful in writing unit tests.
+- Renders only the component under test. 
+- Dependent components are not rendered. So very useful in writing unit tests.
      
 ```typescript
 it("should create a LibraryContainer", function () { 

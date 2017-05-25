@@ -25,9 +25,9 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
 ### An example test
 
 Steps:
-   1) Define a test suite by keyword “describe”.
-   2) Define a test  “it”. 
-   3) Verify results by  using “expect”.
+   1. Define a test suite by keyword “describe”.
+   2. Define a test  “it”. 
+   3. Verify results by  using “expect”.
  
 ```typescript
 describe("sample test", function () {

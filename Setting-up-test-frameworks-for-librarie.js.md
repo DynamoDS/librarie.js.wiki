@@ -12,7 +12,7 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
 
 ## Run 
 
-`$ npm test jest`
+`$ npm run testjest`
 
 Test file is at folder `./__test__/`
 Test report 

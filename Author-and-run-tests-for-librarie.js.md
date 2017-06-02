@@ -17,6 +17,11 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
 Test files are at folder `./__test__/`
 
 ![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/testreport.png)
+
+
+Sample Coverage report looks like
+![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/coveragereport.png)
+
 ## Jest test structure:
 
 ### An example test
@@ -80,9 +85,4 @@ Steps:
           header.simulate('click');            // enzyme function to simulate mouse click
           expect(libraryItem.state('expanded')).to.be.true; }
 ```
-## Create coverage report :
 
-  ` $“npm run testcover” `
-
-Sample Coverage report looks like
-![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/coveragereport.png)

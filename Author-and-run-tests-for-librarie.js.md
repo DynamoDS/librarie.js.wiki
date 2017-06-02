@@ -85,3 +85,4 @@ Steps:
   ` $“npm run testcover” `
 
 Sample Coverage report looks like
+![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/coveragereport.png)

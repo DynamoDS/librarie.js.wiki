@@ -108,8 +108,10 @@ expect(libraryItem ).toMatchSnapshot();
 - File structure of snapshots
 
   Each test file "file.tsx"a corresponding output file "file.tsx.snap" is created in "__snapshots__"
-  Each snapshot in the .snap file starts by statement `exports[`xxxxxxxxxx`] = `` 
-
+  Multiple snapshots are written into the smae .snap file. Each snapshot in the .snap file starts by 
+  statement `exports[`xxxxxxxxxx`] = ``. Create a separate file "test.tsx" for tests with large snapshot data
+  for easy reviewing of snapshot failures.
+     
 - Snapshot content
 
   An example of snapshot created by shallow rendering is shown below.    

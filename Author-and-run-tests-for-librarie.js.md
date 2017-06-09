@@ -71,18 +71,87 @@ Steps:
    5. Verify "State" for testing events.
 
 ```typescript
-          it("should create a LibraryContainer", function () {
-          let libContainer = libController.createLibraryContainer(layoutSpecsJson, loadedTypesJson);
-
-          let libraryItem = mount(<LibraryItem libraryContainer={libContainer} data={data} />); 
-
-          expect(libraryItem.props().data.showHeader).to.be.true;
-          expect(libraryItem.props().data.childItems[0].text).to.equal("Child0"); 
-
-          let header = libraryItem.find(('div.LibraryItemHeader')).at(0);
-          expect(header).to.have.lengthOf(1);             // verify that there is a header
-
-          header.simulate('click');            // enzyme function to simulate mouse click
-          expect(libraryItem.state('expanded')).to.be.true; }
+it("should create a LibraryContainer", function () {
+let libContainer = libController.createLibraryContainer(layoutSpecsJson, loadedTypesJson);
+let libraryItem = mount(<LibraryItem libraryContainer={libContainer} data={data} />); 
+expect(libraryItem.props().data.showHeader).to.be.true;
+expect(libraryItem.props().data.childItems[0].text).to.equal("Child0"); 
+let header = libraryItem.find(('div.LibraryItemHeader')).at(0);
+expect(header).to.have.lengthOf(1);// verify that there is a header
+header.simulate('click');// enzyme function to simulate mouse click
+expect(libraryItem.state('expanded')).to.be.true; }
 ```
 
+### UI Snapshot test 
+          
+A snapshot test verify that the component works correctly by rendering it with the same data, 
+and comparing the rendered HTML against the saved snapshot
+  
+Steps:
+   1. Define Create libraryItem for unit test.
+   2. Render the libraryItem using "shallow" since we want to test single component. 
+   3. Create and compare snapshot by adding lines "expect(libraryItem ).toMatchSnapshot();" 
+      The first time test is run it creates a snapshot in "__snapshots__" folder.
+      When running the test next time it compares new snapshot with the previously saved snapshot. 
+Example test for component library item.
+
+```typescript
+it("Test UI rendering of Library Item", function () {
+let data = new ItemData("");
+data.text = "TestItem";
+data.itemType = "none";
+let libContainer = LibraryEntryPoint.CreateLibraryController();
+let libraryItem = shallow(<LibraryItem libraryContainer={null} data={data} />); 
+expect(libraryItem ).toMatchSnapshot();  
+}); 
+```
+- File structure of snapshots
+  Each test file "file.tsx"a corresponding output file "file.tsx.snap" is created in "__snapshots__"
+  Each snapshot in the .snap file starts by statement "exports[`xxxxxxxxxx`] = ` 
+
+- Snapshot content
+  An example of snapshot created by shallow rendering is shown below.    
+
+```html
+exports[`LibraryContainer Test UI rendering of Library Item 1`] = `
+<div
+  className="LibraryItemContainerNone"
+>
+  <div
+    className="LibraryItemHeader"
+    onClick={[Function]}
+    onMouseLeave={[Function]}
+    onMouseOver={[Function]}
+  >
+    <img
+      className="Arrow"
+      onError={[Function]}
+      src="test-file-stub"
+    />
+    <img
+      className="LibraryItemIcon"
+      onError={[Function]}
+      src=""
+    />
+    <div
+      className="LibraryItemText"
+    >
+      TestItem
+    </div>
+  </div>
+  <div
+    className="LibraryItemBodyContainer"
+  >
+    <div
+      className="LibraryItemBodyElements"
+    />
+  </div>
+</div>
+`;
+```
+- Update failed snapshot 
+
+`$ npm test -- -u`
+  When a component is modified due to a fix the new snapshot will have the updated output and it will show
+  the snapshot as failed. Check the diff in the console and  check if the change is intended. 
+  Snapshot will fail in case of bugs, which are fixed after the  code review. 

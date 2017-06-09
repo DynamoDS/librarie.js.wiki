@@ -60,8 +60,8 @@ expect(libraryItem).to.have.lengthOf(1); }
 
 ### UI test with mount
           
-- Render the component using enzyme function "mount" as we want to test the nested items. 
-- Example test to verify the mouse event expands the library item. 
+Render the component using enzyme function "mount" as we want to test the nested items. 
+Example test to verify the mouse event expands the library item. 
 
 Steps:
    1. Define Create libraryItem for unit test.
@@ -106,10 +106,12 @@ expect(libraryItem ).toMatchSnapshot();
 }); 
 ```
 - File structure of snapshots
+
   Each test file "file.tsx"a corresponding output file "file.tsx.snap" is created in "__snapshots__"
   Each snapshot in the .snap file starts by statement `exports[`xxxxxxxxxx`] = `` 
 
 - Snapshot content
+
   An example of snapshot created by shallow rendering is shown below.    
 
 ```html
@@ -152,6 +154,7 @@ exports[`LibraryContainer Test UI rendering of Library Item 1`] = `
 - Update failed snapshot 
 
 `$ npm test -- -u`
-  When a component is modified due to a fix the new snapshot will have the updated output and it will show
+ 
+ When a component is modified due to a fix the new snapshot will have the updated output and it will show
   the snapshot as failed. Check the diff in the console and  check if the change is intended. 
   Snapshot will fail in case of bugs, which are fixed after the  code review. 

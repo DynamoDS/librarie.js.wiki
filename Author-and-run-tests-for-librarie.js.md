@@ -90,7 +90,7 @@ and comparing the rendered HTML against the saved snapshot
 Steps:
    1. Define Create libraryItem for unit test.
    2. Render the libraryItem using "shallow" since we want to test single component. 
-   3. Create and compare snapshot by adding lines "expect(libraryItem ).toMatchSnapshot();" 
+   3. Create and compare snapshot by adding lines "expect(toJson(libraryItem)).toMatchSnapshot()" 
       The first time test is run it creates a snapshot in "__snapshots__" folder.
       When running the test next time it compares new snapshot with the previously saved snapshot. 
 Example test for component library item.

@@ -165,5 +165,6 @@ exports[`LibraryContainer Test UI rendering of Library Item 1`] = `
  When a component is modified due to a fix the new snapshot will have the updated output and it will show
   the snapshot as failed. Check the diff in the console and  check if the change is intended.
 ![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/snapshot.png)
+
   Snapshot will fail in case of bugs, which are fixed after the  code review. 
 ![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/snapshotdiff.png)

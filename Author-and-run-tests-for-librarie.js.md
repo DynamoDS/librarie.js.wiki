@@ -15,6 +15,7 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
 
 Command to run all tests 
    `$ npm run test`
+
 Command to run single test file 
    `$ jest testfile.ts`
 Test files are at folder `./__test__/`
@@ -156,10 +157,13 @@ exports[`LibraryContainer Test UI rendering of Library Item 1`] = `
 </div>
 `;
 ```
+
 - Update failed snapshot 
 
 `$ npm test -- -u`
  
  When a component is modified due to a fix the new snapshot will have the updated output and it will show
-  the snapshot as failed. Check the diff in the console and  check if the change is intended. 
+  the snapshot as failed. Check the diff in the console and  check if the change is intended.
+![](librarie.js/docs/wikifortest/snapshotdiff.png)
   Snapshot will fail in case of bugs, which are fixed after the  code review. 
+![](librarie.js/docs/wikifortest/snapshot.png)

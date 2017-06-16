@@ -9,11 +9,14 @@ Chai, Enzyme are some of the assertion libraries useful for react testing.
     `$ npm install`
     `$ npm install --save-dev jest babel-jest `   
     `$ npm install --save-dev ts-jest @types/jest` //To support typescript
+    `$ >npm install jest -g` // To run single test file.  
 
 ## Run 
 
-`$ npm run test`
-
+Command to run all tests 
+   `$ npm run test`
+Command to run single test file 
+   `$ jest testfile.ts`
 Test files are at folder `./__test__/`
 
 ![](https://github.com/DynamoDS/librarie.js/blob/master/docs/wikifortest/testreport.png)
